@@ -70,7 +70,7 @@ pip install -r requirements.txt
 Then run the notebooks in order:
 
 ```text
-01_eda.ipynb
+01_pra.ipynb
       ↓
 02_data_cleaning.ipynb
       ↓
